@@ -4,45 +4,32 @@ This directory is dedicated to the exercises of **Part 1** of the Full Stack Ope
 
 ## 📝 Exercises Checklist
 
-- [ ] **Course Info (Exercises 1.1 - 1.5)**
-  - [ ] 1.1: course info, step1
-  - [ ] 1.2: course info, step2
-  - [ ] 1.3: course info, step3
-  - [ ] 1.4: course info, step4
-  - [ ] 1.5: course info, step5
-- [ ] **Unicafe (Exercises 1.6 - 1.11)**
-  - [ ] 1.6: unicafe, step1
-  - [ ] 1.7: unicafe, step2
-  - [ ] 1.8: unicafe, step3
-  - [ ] 1.9: unicafe, step4
-  - [ ] 1.10: unicafe, step5
-  - [ ] 1.11: unicafe, step6
-- [ ] **Anecdotes (Exercises 1.12 - 1.14)**
-  - [ ] 1.12: anecdotes, step1
-  - [ ] 1.13: anecdotes, step2
-  - [ ] 1.14: anecdotes, step3
+- [x] **Course Info (Exercises 1.1 - 1.5)** → `part1/courseinfo`
+  - [x] 1.1: course info, step1
+  - [x] 1.2: course info, step2
+  - [x] 1.3: course info, step3
+  - [x] 1.4: course info, step4
+  - [x] 1.5: course info, step5
+- [x] **Unicafe (Exercises 1.6 - 1.11)** → `part1/unicafe`
+  - [x] 1.6: unicafe, step1
+  - [x] 1.7: unicafe, step2
+  - [x] 1.8: unicafe, step3
+  - [x] 1.9: unicafe, step4
+  - [x] 1.10: unicafe, step5
+  - [x] 1.11: unicafe, step6
+- [x] **Anecdotes (Exercises 1.12 - 1.14)** → `part1/anecdotes`
+  - [x] 1.12: anecdotes, step1
+  - [x] 1.13: anecdotes, step2
+  - [x] 1.14: anecdotes, step3
 
 ---
 
-## 🛠️ Setting up React with Vite
+## 🛠️ Running the Apps
 
-For these exercises, you will build React applications. It is recommended to create a Vite project for each group of exercises.
-
-To create a new Vite app inside this folder, run:
+Each subproject is a Vite React app:
 
 ```bash
-# Inside the part1 directory
-npm create vite@latest courseinfo -- --template react
-# OR
-npm create vite@latest unicafe -- --template react
-# OR
-npm create vite@latest anecdotes -- --template react
-```
-
-Then navigate into the project directory, install dependencies, and start the development server:
-
-```bash
-cd courseinfo
+cd part1/courseinfo   # or unicafe / anecdotes
 npm install
 npm run dev
 ```
