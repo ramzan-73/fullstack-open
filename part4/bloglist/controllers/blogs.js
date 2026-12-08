@@ -96,4 +96,28 @@ blogsRouter.put('/:id', async (request, response, next) => {
   }
 })
 
+blogsRouter.post('/:id/comments', async (request, response, next) => {
+  try {
+    const { comment } = request.body
+    if (!comment || !comment.trim()) {
+      return response.status(400).json({ error: 'comment is required' })
+    }
+
+    const blog = await Blog.findById(request.params.id)
+    if (!blog) {
+      return response.status(404).end()
+    }
+
+    blog.comments = blog.comments.concat(comment.trim())
+    const savedBlog = await blog.save()
+    const populatedBlog = await savedBlog.populate('user', {
+      username: 1,
+      name: 1,
+    })
+    response.status(201).json(populatedBlog)
+  } catch (error) {
+    next(error)
+  }
+})
+
 export default blogsRouter

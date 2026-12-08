@@ -16,10 +16,10 @@ Welcome to your Full Stack Open course workspace! This repository organizes exer
   - Unit and integration testing, backend structure, JWT authentication, and user management (`bloglist`).
 - [x] **[Part 5: Testing React Apps](part5/README.md)**
   - Frontend testing with Vitest & Testing Library, Playwright E2E tests, custom refs, and `localStorage` token management (`bloglist-frontend`, `bloglist-e2e`).
-- [ ] **Part 6: Advanced State Management**
-  - Flux architecture, Redux, Redux Toolkit, useReducer context, and React Query.
-- [ ] **Part 7: React Router, Custom Hooks, Styling**
-  - Client-side routing, Webpack customization, CSS styling libraries, and UI component frameworks.
+- [x] **[Part 6: Advanced State Management](part6/README.md)**
+  - Redux (`unicafe-redux`), Redux Toolkit + async thunks (`redux-anecdotes`), React Query & `useReducer` context (`query-anecdotes`).
+- [x] **[Part 7: React Router, Custom Hooks, Styling](part7/README.md)**
+  - Client-side routing (`routed-anecdotes`), custom hooks (`country-hook`, `ultimate-hooks`), and Redux + Router + comments + styling (`bloglist-extended`).
 - [ ] **Part 8: GraphQL**
   - GraphQL schemas, mutations, Apollo Client, and subscription updates.
 - [ ] **Part 9: TypeScript**

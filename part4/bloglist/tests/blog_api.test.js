@@ -179,4 +179,15 @@ describe('deletion and updating of a blog', () => {
 
     assert.strictEqual(response.body.likes, blogToUpdate.likes + 10)
   })
+
+  test('adds an anonymous comment to a blog', async () => {
+    const [blogToComment] = await helper.blogsInDb()
+
+    const response = await api
+      .post(`/api/blogs/${blogToComment.id}/comments`)
+      .send({ comment: 'Great post!' })
+      .expect(201)
+
+    assert.ok(response.body.comments.includes('Great post!'))
+  })
 })
